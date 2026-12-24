@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111622"/>
+      <stop offset="1" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="gPrism" x1="16" y1="12" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="0.55" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="gOrbit" x1="8" y1="40" x2="56" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#gBg)"/>
+  <ellipse cx="32" cy="34" rx="23" ry="8.5" transform="rotate(-22 32 34)" stroke="url(#gOrbit)" stroke-width="2.2" opacity="0.85"/>
+  <path d="M32 13L50 45H40.5L32 29.2L23.5 45H14L32 13Z" fill="url(#gPrism)"/>
+  <path d="M32 29.2L40.5 45H23.5L32 29.2Z" fill="#0b0e14" opacity="0.72"/>
+  <path d="M32 13L50 45" stroke="#a5f3fc" stroke-width="1" opacity="0.65"/>
+</svg>
