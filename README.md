@@ -5,8 +5,8 @@ An Antigravity-inspired **agentic AI coding assistant, live code editor, preview
 ## Live Links
 
 - **Live Website (Desktop + Mobile PWA):** https://krishnajagwani2011-lab.github.io/gravity-ai/
-- **Android App APK Download:** https://github.com/krishnajagwani2011-lab/gravity-ai/releases/latest/download/GravityAI-v1.0.0.apk
-- **Releases Page:** https://github.com/krishnajagwani2011-lab/gravity-ai/releases/latest
+- **Android App APK Download (Direct):** https://krishnajagwani2011-lab.github.io/gravity-ai/downloads/GravityAI-v1.0.0.apk
+- **GitHub Repository:** https://github.com/krishnajagwani2011-lab/gravity-ai
 
 ## Features
 

@@ -2,5 +2,6 @@ android/build/
 *.keystore
 *.jks
 *.apk
+!downloads/GravityAI-v1.0.0.apk
 .DS_Store
 node_modules/
